@@ -146,6 +146,16 @@
       border-color: rgba(124, 58, 237, 0.5);
     }
 
+    .app-store {
+      display: inline-block;
+      margin-top: 28px;
+      border-radius: 10px;
+      transition: transform 0.2s;
+    }
+
+    .app-store img { display: block; }
+    .app-store:hover { transform: translateY(-2px); }
+
     /* Features */
     .features {
       display: grid;
@@ -287,6 +297,9 @@
       <a href="https://play.wedgietrivia.com" class="btn-primary">Play Now</a>
       <a href="#how" class="btn-secondary">How It Works</a>
     </div>
+    <a href="https://apps.apple.com/app/id6789035084" class="app-store">
+      <img src="app-store-badge.svg" alt="Download on the App Store" width="168" height="56">
+    </a>
   </section>
 
   <section class="features">
