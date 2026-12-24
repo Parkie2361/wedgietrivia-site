@@ -146,15 +146,52 @@
       border-color: rgba(124, 58, 237, 0.5);
     }
 
-    .app-store {
-      display: inline-block;
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
       margin-top: 28px;
+    }
+
+    .store-buttons a {
       border-radius: 10px;
       transition: transform 0.2s;
     }
 
+    .store-buttons a:hover { transform: translateY(-2px); }
     .app-store img { display: block; }
-    .app-store:hover { transform: translateY(-2px); }
+
+    /* Same size and look as Apple's badge, which is a fixed image. */
+    .android-app {
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 168px;
+      height: 56px;
+      border: 1px solid #a6a6a6;
+      background: #000;
+      color: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      text-align: left;
+      text-decoration: none;
+    }
+
+    .android-app small {
+      display: block;
+      font-size: 12px;
+      line-height: 14px;
+    }
+
+    .android-app strong {
+      display: block;
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 25px;
+      letter-spacing: -0.3px;
+    }
 
     /* Features */
     .features {
@@ -297,9 +334,17 @@
       <a href="https://play.wedgietrivia.com" class="btn-primary">Play Now</a>
       <a href="#how" class="btn-secondary">How It Works</a>
     </div>
-    <a href="https://apps.apple.com/app/id6789035084" class="app-store">
-      <img src="app-store-badge.svg" alt="Download on the App Store" width="168" height="56">
-    </a>
+    <div class="store-buttons">
+      <a href="https://apps.apple.com/app/id6789035084" class="app-store">
+        <img src="app-store-badge.svg" alt="Download on the App Store" width="168" height="56">
+      </a>
+      <a href="/download" class="android-app">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"/>
+        </svg>
+        <span><small>Download for</small> <strong>Android</strong></span>
+      </a>
+    </div>
   </section>
 
   <section class="features">
